@@ -1,4 +1,4 @@
-# <img width="16" height="16" src="https://img.icons8.com/office/16/react.png" alt="react"/> React con Jon Mircha
+# <img width="26" height="26" src="https://img.icons8.com/office/26/react.png" alt="react"/> React con Jon Mircha
 
 ---
 
